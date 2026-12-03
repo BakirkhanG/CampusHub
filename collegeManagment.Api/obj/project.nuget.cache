@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ngmzQZ9tz9k=",
+  "success": true,
+  "projectFilePath": "B:\\campusHub\\collegeManagment.Api\\collegeManagment.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\bakir\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.6\\microsoft.aspnetcore.openapi.10.0.6.nupkg.sha512",
+    "C:\\Users\\bakir\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512"
+  ],
+  "logs": []
+}
